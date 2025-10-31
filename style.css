@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(253, 245, 235);
+}
+button{
+    background-color: rgb(27, 55, 70);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display:block;
+    margin: 10px auto;
+}
+header {
+    padding: 10px;
+    background-color: rgb(39, 144, 201);
+    color: white;
+    text-align: center;
+}
+
+main {
+    width: 90%;
+    margin: 20px auto;
+
+    background-color: rgb(192, 192, 187)
+}
+#name{
+    color:rgb(36, 36, 122)
+}
+img {
+    display:block;
+
+margin: 10px auto;
+border-radius: 100px;
+
+}
+table{
+    width:100%;
+    margin-top:20px
+}
+
+th{
+    color:black;
+    background-color: rgb(167, 167, 168);
+    padding: 10px;
+}
+
